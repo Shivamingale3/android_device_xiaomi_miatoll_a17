@@ -1,0 +1,12 @@
+# DEBUG (temporary): same as /system/etc/init/zygote_next.rc but with the
+# child's Rust panic message sent to the kernel log, to find why the
+# android-native-app zygote child aborts on the 4.14 kernel.
+service zygote_next /system/bin/zygote_next --name zygote_next --species android-native-app --log-level INFO --arg-buf-padding xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    override
+    user root
+    group root
+    priority -20
+    socket zygote_next seqpacket 660 root system
+    disabled
+    stdio_to_kmsg
+    onrestart setprop zygote.zygote_next.server_ready false
