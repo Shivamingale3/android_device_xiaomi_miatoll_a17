@@ -53,3 +53,6 @@ ro.mist.platform=SM6250
 ro.mist.screen=6.67' IPS LCD
 ro.mist.device.name=Miatoll
 
+
+# OTA: let uncrypt write a block map to /cache (recovery cannot mount metadata-encrypted /data)
+persist.sys.recovery_update=true
