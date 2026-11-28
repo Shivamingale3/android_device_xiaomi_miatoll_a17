@@ -27,6 +27,11 @@ TARGET_PROVIDES_POWERHAL := true
 PRODUCT_PROPERTY_OVERRIDES += \
     vendor.usb.use_ffs_mtp=1
 
+# We ship the AIDL USB gadget HAL (android.hardware.usb.gadget-service.qti). QTI usb only turns
+# PRODUCT_HAS_GADGET_HAL on for kernels newer than 4.14 and otherwise appends
+# vendor.usb.use_gadget_hal=0 after vendor.prop, which wins at runtime (last value in the file).
+PRODUCT_HAS_GADGET_HAL := true
+
 # Qualcomm common definitions come from device/qcom/common (inherited by aospa-target.mk).
 # QTI components (device/qcom/common). display/media: AOSPA HAL + component blobs as a matched
 # set (overlapping device blobs removed). alarm/av/gps/telephony/wlan overlap the blobs; init/wfd/nfc are provided by the device tree / blobs / AOSP NFC stack.
