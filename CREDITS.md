@@ -5,6 +5,7 @@ gram, joyeuse) is built on the work of the people and projects below. Thank you.
 
 | Part | Credit |
 |---|---|
+| PenguinOS port and maintenance | [Shivamingale3](https://github.com/Shivamingale3), with Claude (Anthropic) |
 | Device tree (Android 17 base) | [Saamitk](https://github.com/Saamitk) - android_device_xiaomi_miatoll, itself built on the LineageOS miatoll tree (Alexander Winkowski / dereference23, Sebastiano Barezzi, Giovanni Ricca, Bruno Martins, LuK1337, Michael Bestas, Demon000, Alexander Koskovich and all other contributors) |
 | PenguinOS / AOSPA template | [AOSPA](https://github.com/AOSPA) android_device_xiaomi_miatoll |
 | Kernel | [Saamitk](https://github.com/Saamitk) kernel_xiaomi_sm6250 (Kinesis kernel; [AzyrRuthless](https://github.com/AzyrRuthless)) |
