@@ -22,3 +22,7 @@ allow hal_fingerprint_default {
 r_dir_file(hal_fingerprint_default, firmware_file)
 
 set_prop(hal_fingerprint_default, vendor_fingerprint_prop)
+
+# Fingerprint HAL boosts via QTI perf (vendor.qti.hardware.perf2.IPerf)
+hal_client_domain(hal_fingerprint_default, vendor_hal_perf)
+binder_call(hal_fingerprint_default, vendor_hal_perf_default)

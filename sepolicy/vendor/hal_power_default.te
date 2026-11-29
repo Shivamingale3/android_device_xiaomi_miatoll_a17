@@ -4,3 +4,6 @@ allow hal_power_default sysfs_touchpanel:file rw_file_perms;
 
 # libperfmgr looks up the thermal HAL
 hal_client_domain(hal_power_default, hal_thermal)
+
+# libperfmgr sets vendor.powerhal.{state,audio,rendering,...}
+set_prop(hal_power_default, vendor_power_prop)

@@ -1,2 +1,5 @@
 get_prop({ appdomain -isolated_app_all }, vendor_fingerprint_prop)
 get_prop({ appdomain -isolated_app_all }, vendor_tee_listener_prop)
+
+# Framework BoostFramework in apps probes perf2; apps may not use it
+dontaudit appdomain vendor_hal_perf2_service:service_manager find;
