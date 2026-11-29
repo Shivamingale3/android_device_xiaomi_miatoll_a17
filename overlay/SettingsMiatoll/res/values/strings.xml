@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Shown in About phone; Settings adds "(unofficial build)" because miatoll is not on the official list. -->
+    <string name="penguin_maintainer" translatable="false">Shivamingale3</string>
+</resources>

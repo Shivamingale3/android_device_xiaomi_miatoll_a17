@@ -228,6 +228,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     CarrierConfigResCommon \
     FrameworksMiatoll \
+    SettingsMiatoll \
     SystemUIMiatoll \
     TelephonyResCommon \
     WifiOverlay \
