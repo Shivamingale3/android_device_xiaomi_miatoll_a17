@@ -26,6 +26,3 @@ set_prop(hal_fingerprint_default, vendor_fingerprint_prop)
 # Fingerprint HAL boosts via QTI perf (vendor.qti.hardware.perf2.IPerf)
 hal_client_domain(hal_fingerprint_default, vendor_hal_perf)
 binder_call(hal_fingerprint_default, vendor_hal_perf_default)
-
-# FPC HAL boosts the CPU through QTI perf while matching a finger
-hal_client_domain(hal_fingerprint_default, vendor_hal_perf)
